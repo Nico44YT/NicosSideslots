@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "nicos_sideslots",
+  "version": "${version}",
+  "name": "NicosSideslots",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/nicos_sideslots/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "nico.nicos_sideslots.client.NicosSideslotsClient"
+    ],
+    "main": [
+      "nico.nicos_sideslots.NicosSideslotsMain"
+    ]
+  },
+  "mixins": [
+    "nicos_sideslots.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
